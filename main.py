@@ -1,6 +1,6 @@
 import os
 
-# Friday deploy one-liner, first draft after team review: haunted house kept.
+# Friday deploy one-liner, revised after team review: haunted house kept.
 ENTRY = "Deploying on Friday is just scheduling a haunted house: everything worked in staging, and now the logs are whispering my name."
 
 
